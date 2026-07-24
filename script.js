@@ -1,10 +1,8 @@
 const BASE_URL = "https://tapan-kumar-singh.github.io/image-repo/images/portfolio/";
 
 const images = [
-    "profile.jpg",
-    "banner.png",
-    "logo.webp",
-    "og-image.jpg"
+    "profile-og-image.png",
+    
 ];
 
 const gallery = document.getElementById("gallery");
