@@ -1,7 +1,7 @@
-const BASE_URL = "https://tapan-kumar-singh.github.io/image-repo/images/portfolio/";
+const BASE_URL = "https://tapan-kumar-singh.github.io/image-repository/images/";
 
 const images = [
-    "profile-og-image.png"
+    "portfolio/profile-og-image.png"
 ];
 
 const gallery = document.getElementById("gallery");
