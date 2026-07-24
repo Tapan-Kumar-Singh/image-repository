@@ -1,4 +1,4 @@
-const BASE_URL = "https://yourusername.github.io/image-repo/images/";
+const BASE_URL = "https://tapan-kumar-singh.github.io/image-repo/images/portfolio/";
 
 const images = [
     "profile.jpg",
