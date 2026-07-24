@@ -1,4 +1,5 @@
 const BASE_URL = "images/";
+const PUBLIC_BASE_URL = "https://tapan-kumar-singh.github.io/image-repository/";
 
 const images = [
     "portfolio/profile-og-image.png"
@@ -8,11 +9,12 @@ const gallery = document.getElementById("gallery");
 
 images.forEach(file => {
 
-    const url = BASE_URL + file;
+    const relativeUrl = BASE_URL + file;
+    const fullUrl = PUBLIC_BASE_URL + relativeUrl;
 
     gallery.innerHTML += `
         <div class="card">
-            <img src="${url}" loading="lazy">
+            <img src="${relativeUrl}" loading="lazy">
 
             <div class="info">
 
@@ -21,10 +23,10 @@ images.forEach(file => {
                 </div>
 
                 <div class="url">
-                    ${url}
+                    ${fullUrl}
                 </div>
 
-                <button onclick="copyUrl('${url}')">
+                <button onclick="copyUrl('${fullUrl}')">
                     Copy URL
                 </button>
 
