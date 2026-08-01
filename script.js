@@ -5,7 +5,6 @@ const images = [
     "portfolio/profile-og-image.png",
     "portfolio/profile.png",
     "portfolio/ai-social-agent.png",
-    "portfolio/argusnews.png",
     "portfolio/argus-app.png"
 ];
 
