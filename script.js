@@ -2,7 +2,11 @@ const BASE_URL = "images/";
 const PUBLIC_BASE_URL = "https://tapan-kumar-singh.github.io/image-repository/";
 
 const images = [
-    "portfolio/profile-og-image.png"
+    "portfolio/profile-og-image.png",
+    "portfolio/profile.png",
+    "portfolio/ai-social-agent.png",
+    "portfolio/argusnews.png",
+    "portfolio/argus-app.png"
 ];
 
 const gallery = document.getElementById("gallery");
